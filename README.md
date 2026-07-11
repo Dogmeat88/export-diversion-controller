@@ -14,7 +14,6 @@ There is an off the shelf device that seem to do the same thing as this project.
 
 I have not tested this device, it might be a good alternative for some people: [3kw Solar Immersion Controller Power Distributor](https://s.click.aliexpress.com/e/_De9Gy9j)
 
-**Disclosure:** This README contains affiliate links. I may earn a commission from qualifying purchases. #Ad
 
 ## Hardware
 * [ESP32-C3 SuperMini Dev Board](https://s.click.aliexpress.com/e/_DEkIgvN)
@@ -38,7 +37,7 @@ wifi_ssid: '<SSID>'
 wifi_password: '<PASSWORD>'
 
 
-Then run: ```esphome run diversion.yaml```
+Then run: ```esphome run export-diversion-controller.yaml```
 ## Wiring Diagram
 ![](assets/diversion-wiring-diagram.png)
 ## PCB
